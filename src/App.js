@@ -4,19 +4,19 @@ import Home from './pages/Home/Home';
 import HomeServices from './pages/HomeServices/HomeServices';
 import HomeGallery from './pages/HomeGallery/HomeGallery';
 import Popup from './components/Popup/Popup';
-import easterImg from './assets/images/popup/easter-update.webp';
+import fridayOffImg from './assets/images/popup/friday-off-popup.webp';
 import './App.css';
 import '@fortawesome/fontawesome-free/css/all.min.css';
 function App() {
-  const [showPopup, setShowPopup] = useState(false);
+  const [showPopup, setShowPopup] = useState(true);
 
   return (
     <div className="App">
       <Router>
         <Popup isOpen={showPopup} onClose={() => setShowPopup(false)}>
           <img
-            src={easterImg}
-            alt="Easter Hours"
+            src={fridayOffImg}
+            alt="Closed on Friday"
             style={{ width: '100%' }}
           />
         </Popup>
